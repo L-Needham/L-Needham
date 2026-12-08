@@ -1,4 +1,4 @@
-# Hi, I'm Lachlan
+## Hi, I'm Lachlan
 
 Software developer with an IT operations background, based in Brisbane, Australia. I build desktop and Android tools, automate IT environments, and take things apart to see how they work. BCompSc (Cyber Security minor), University of the Sunshine Coast, 2025.
 
